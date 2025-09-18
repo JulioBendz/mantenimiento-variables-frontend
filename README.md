@@ -1,27 +1,23 @@
-# Mantenimiento de Variables y Fórmulas
+# Mantenimiento de Variables y Fórmulas (Frontend)
 
-Este proyecto es una solución **end-to-end** para la gestión de variables y fórmulas matemáticas, incluyendo frontend en React, backend en .NET, pruebas automatizadas, integración continua y despliegue. Está diseñado para ser escalable, mantenible y fácil de extender.
+Este proyecto es una solución **frontend** en React para la gestión de variables y fórmulas matemáticas, con pruebas automatizadas y cobertura de código superior al 85%. Está diseñado para ser escalable, mantenible y fácil de extender.
 
 ---
 
 ## Características principales
 
-- **Frontend React:**  
-  - Gestión dinámica de variables y fórmulas.
+- **Frontend React:**
+  - Gestión dinámica de variables y fórmulas matemáticas.
   - Historial, edición, copia y eliminación múltiple.
   - Buscador, paginación y feedback visual.
-  - UI lista para integración con backend.
+  - UI moderna y fácil de extender.
 
-- **Backend .NET (API):**  
-  - Estructura preparada para exponer endpoints RESTful.
-  - Pensado para persistencia, autenticación y lógica de negocio.
-
-- **Pruebas automatizadas:**  
+- **Pruebas automatizadas:**
   - Unitarias y de integración con Jest y React Testing Library.
   - Cobertura superior al 85% en componentes y lógica.
   - Listo para agregar pruebas end-to-end (E2E) con Cypress o Playwright.
 
-- **Ciclo DevOps:**  
+- **Ciclo DevOps:**
   - Listo para integración continua (CI) y despliegue continuo (CD).
   - Buenas prácticas de versionado, documentación y calidad de código.
 
@@ -35,10 +31,7 @@ Este proyecto es una solución **end-to-end** para la gestión de variables y f�
   /utils           # Funciones utilitarias y helpers
   /hooks           # Custom hooks de React
   /__tests__       # Pruebas unitarias e integración
-/MantenimientoVariablesApi
-  /Controllers     # Controladores .NET para la API
-  /Models          # Modelos de datos
-  /...             # Otros archivos backend
+  /assets          # Imágenes y recursos
 README.md
 package.json
 ...
@@ -51,8 +44,8 @@ package.json
 ### 1. Clonar el repositorio
 
 ```sh
-git clone https://github.com/tu-usuario/mantenimiento-variables.git
-cd mantenimiento-variables
+git clone https://github.com/JulioBendz/mantenimiento-variables-frontend.git
+cd mantenimiento-variables-frontend
 ```
 
 ### 2. Instalar dependencias frontend
@@ -67,15 +60,6 @@ npm install
 npm start
 ```
 Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
-
-### 4. Ejecutar backend (.NET)
-
-```sh
-cd MantenimientoVariablesApi
-dotnet restore
-dotnet run
-```
-Por defecto, la API estará disponible en [http://localhost:5000](http://localhost:5000) o el puerto configurado.
 
 ---
 
@@ -97,7 +81,7 @@ npm test -- --coverage
 
 ### Pruebas end-to-end (E2E)
 
-> **Recomendado:**  
+> **Recomendado:**
 > Agrega [Cypress](https://www.cypress.io/) o [Playwright](https://playwright.dev/) para simular flujos completos de usuario.
 
 Ejemplo de instalación Cypress:
@@ -110,12 +94,10 @@ npx cypress open
 
 ## Despliegue
 
-- **Frontend:**  
-  Puedes desplegar en Vercel, Netlify, Azure Static Web Apps, etc.
-- **Backend:**  
-  Despliegue en Azure App Service, AWS, Heroku, o tu servidor preferido.
-- **CI/CD:**  
-  Configura pipelines en GitHub Actions, GitLab CI, Azure DevOps, etc., para automatizar tests y despliegue.
+**Frontend:**  
+Puedes desplegar en Vercel, Netlify, Azure Static Web Apps, etc.
+**CI/CD:**  
+Configura pipelines en GitHub Actions, GitLab CI, Azure DevOps, etc., para automatizar tests y despliegue.
 
 ---
 
@@ -124,9 +106,9 @@ npx cypress open
 - **Desarrollo guiado por tests:** Escribe tests para cada nueva funcionalidad.
 - **Integración continua:** Usa pipelines para validar cada cambio.
 - **Revisión de código:** Haz pull requests y revisa en equipo.
-- **Documentación:** Mantén este README y la documentación técnica actualizada.
-- **Monitoreo y feedback:** Agrega logs, manejo de errores y monitoreo en producción.
-- **Refactorización continua:** Aprovecha la alta cobertura para mejorar el código sin miedo.
+-- **Documentación:** Mantén este README y la documentación técnica actualizada.
+-- **Monitoreo y feedback:** Agrega logs, manejo de errores y monitoreo en producción.
+-- **Refactorización continua:** Aprovecha la alta cobertura para mejorar el código sin miedo.
 
 ---
 
